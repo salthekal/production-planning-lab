@@ -4,6 +4,8 @@ Production planning on 221 real days of a food producer (27 products: cooking oi
 
 **Live page:** https://salmanaboud.com/production-planning-lab/
 
+The page is interactive: replay the 221 days, run the factory with your own rule in the browser (same results as the Python code), open any product, and break the plan.
+
 ## Results on days the planner had not seen (1 April to 9 August 2023)
 | | Average stock | Average wait | Shipped by the next day | Production starts |
 |---|---|---|---|---|
